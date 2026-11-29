@@ -1,0 +1,24 @@
+# Brain MRI dataset
+xai-series-master/data/brain_mri/
+
+# Trained model
+*.pt
+*.pth
+*.ckpt
+
+# Compressed files
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+.venv/
+
+# Sensitive information
+.env

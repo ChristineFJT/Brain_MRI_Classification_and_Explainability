@@ -1,0 +1,3 @@
+Index,File,Actual,Prediction,Target,Softmax
+14,xai-series-master\data\brain_mri\Testing\glioma_tumor\image(21).jpg,glioma_tumor,glioma_tumor,0,0.51070803
+0,xai-series-master\data\brain_mri\Testing\glioma_tumor\image(1).jpg,glioma_tumor,pituitary_tumor,3,0.52101374
